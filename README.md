@@ -99,3 +99,7 @@ Tianyi Zhou and Dacheng Tao, *GoDec: Randomized Low-rank & Sparse Matrix Decompo
 Tianyi Zhou and Dacheng Tao, *Greedy Bilateral Sketch, Completion and Smoothing*, AISTATS 2013. DOI: [10.5555/3042817.3042875](https://dl.acm.org/doi/10.5555/3042817.3042875)
 
 Python implementation: J. Fattaccioli (Department of Chemistry, ENS) — March 2020.
+
+## Related
+
+[imagej-background-removal](https://github.com/FattaccioliLab/imagej-background-removal) implements the same family of low-rank + sparse background-removal methods as an ImageJ/Fiji plugin (Java), while this repository provides a Python implementation.
